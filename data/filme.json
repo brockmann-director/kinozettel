@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-19T07:40:00Z",
+ "updatedAt": "2026-11-26T07:15:00Z",
  "note": "Kurze Inhaltsangaben, eigene Worte. Zuordnung über den Titel (unscharf).",
  "items": [
   {
@@ -358,6 +358,33 @@
   {
    "t": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
    "s": "Dokumentarfilm über den Schweizer Architekten Peter Zumthor und seine Bauten."
+  },
+  {
+   "t": "Mr. Turner - Meister des Lichts",
+   "a": [
+    "Mr. Turner"
+   ],
+   "d": "Mike Leigh",
+   "y": 2014,
+   "s": "Die letzten 25 Lebensjahre des englischen Malers J. M. W. Turner (Timothy Spall), eines exzentrischen Einzelgängers, der kaum über seine Kunst spricht. Spall wurde dafür in Cannes als bester Darsteller ausgezeichnet."
+  },
+  {
+   "t": "Eyes Wide Shut",
+   "d": "Stanley Kubrick",
+   "y": 1999,
+   "s": "Ein New Yorker Arzt (Tom Cruise) gerät nach einem Geständnis seiner Frau (Nicole Kidman) auf eine nächtliche Odyssee, die in einer geheimen maskierten Gesellschaft endet. Kubricks letzter Film."
+  },
+  {
+   "t": "Barrio Triste",
+   "s": "Am Stadtrand von Medellín berichten Ende der 1980er Anwohner von seltsamen Lichtern, die vom Himmel herabsteigen."
+  },
+  {
+   "t": "Holy Wood Dust",
+   "s": "Neuer Dokumentarfilm von Victor Kossakovsky („Aquarela“, „Gunda“)."
+  },
+  {
+   "t": "Eternity - Florentina Holzinger",
+   "s": "Film der Performance-Künstlerin Florentina Holzinger: Eine Gruppe von Frauen kehrt einer von Krieg und Klimakollaps zerrütteten Welt den Rücken."
   }
  ]
 }
