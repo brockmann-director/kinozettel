@@ -1,0 +1,19 @@
+# Hält das Supabase-Gratisprojekt aktiv (wird sonst nach 7 Tagen ohne Zugriff pausiert).
+name: Supabase keepalive
+on:
+  schedule:
+    - cron: '17 6 */3 * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Datenbank kurz abfragen
+        run: |
+          URL='https://xvhuljefiqvprabpapcb.supabase.co'
+          KEY='sb_publishable_E7jP8kgVCX3kTVs9KICmcA_M9TXuCkh'
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST "$URL/rest/v1/rpc/kz_me" \
+            -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H 'Content-Type: application/json' \
+            -d '{"p_token":"keepalive"}')
+          echo "HTTP $code"
+          [ "$code" -lt 500 ]
