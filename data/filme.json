@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-26T07:15:00Z",
+ "updatedAt": "2026-12-05T11:00:00Z",
  "note": "Kurze Inhaltsangaben, eigene Worte. Zuordnung über den Titel (unscharf).",
  "items": [
   {
@@ -385,6 +385,63 @@
   {
    "t": "Eternity - Florentina Holzinger",
    "s": "Film der Performance-Künstlerin Florentina Holzinger: Eine Gruppe von Frauen kehrt einer von Krieg und Klimakollaps zerrütteten Welt den Rücken."
+  },
+  {
+   "t": "Wake in Fright",
+   "d": "Ted Kotcheff",
+   "y": 1971,
+   "s": "Ein junger Lehrer strandet auf dem Weg in die Ferien in einer Bergbaustadt im australischen Outback und versinkt in einem Strudel aus Bier, Glücksspiel und Gewalt. Lange verschollener Kultfilm."
+  },
+  {
+   "t": "Blood Simple – Eine mörderische Nacht",
+   "a": [
+    "Blood Simple"
+   ],
+   "d": "Joel & Ethan Coen",
+   "y": 1984,
+   "s": "Ein texanischer Barbesitzer heuert einen Privatdetektiv an, um seine untreue Frau und ihren Liebhaber töten zu lassen – und alles läuft schief. Das Debüt der Coens, mit Frances McDormand."
+  },
+  {
+   "t": "Brazil",
+   "d": "Terry Gilliam",
+   "y": 1985,
+   "s": "In einem absurd-bürokratischen Überwachungsstaat gerät ein kleiner Beamter durch einen Tippfehler in die Mühlen des Systems und flüchtet sich in Tagträume. Gilliams dystopische Satire."
+  },
+  {
+   "t": "Asphaltrennen",
+   "a": [
+    "Two-Lane Blacktop"
+   ],
+   "d": "Monte Hellman",
+   "y": 1971,
+   "s": "Zwei wortkarge Typen fahren mit ihrem getunten Chevy durch den amerikanischen Südwesten und liefern sich ein Rennen quer durchs Land. Minimalistisches Kult-Roadmovie."
+  },
+  {
+   "t": "Stirb langsam",
+   "a": [
+    "Die Hard"
+   ],
+   "d": "John McTiernan",
+   "y": 1988,
+   "s": "Ein New Yorker Cop (Bruce Willis) sitzt an Heiligabend in einem Hochhaus in Los Angeles fest, das von Terroristen besetzt wird. Actionklassiker mit Alan Rickman."
+  },
+  {
+   "t": "Die Verfluchten (1960)",
+   "a": [
+    "House of Usher"
+   ],
+   "d": "Roger Corman",
+   "y": 1960,
+   "s": "Ein junger Mann will seine Verlobte aus dem düsteren Haus Usher holen, doch ihr Bruder (Vincent Price) glaubt, auf der Familie liege ein Fluch. Cormans erste Poe-Verfilmung."
+  },
+  {
+   "t": "Die letzte Vorstellung",
+   "a": [
+    "The Last Picture Show"
+   ],
+   "d": "Peter Bogdanovich",
+   "y": 1971,
+   "s": "Jugendliche in einer sterbenden texanischen Kleinstadt Anfang der 1950er, deren Kino bald schließt. Schwarzweiß-Klassiker mit Jeff Bridges."
   }
  ]
 }
