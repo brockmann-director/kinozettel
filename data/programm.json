@@ -1,2019 +1,18 @@
 {
- "updatedAt": "2026-11-26T07:00:00Z",
- "source": "Kinoseiten Savoy, Abaton, CinemaxX/Holi (26.11.); übrige Kinos aus dem Abgleich vom 19.11.",
+ "updatedAt": "2026-12-05T10:30:00Z",
+ "source": "Kinoseiten Savoy, Abaton, CinemaxX/Holi, Passage, Cineville (3001, Studio, Metropolis, B-Movie, FilmRaum), Abruf 5.12.",
  "window": {
-  "from": "2026-11-26",
-  "to": "2026-12-09"
+  "from": "2026-12-05",
+  "to": "2026-12-16"
  },
- "note": "Abgleich 26.11.: Savoy, Abaton, CinemaxX Dammtor und Holi frisch von den Kinoseiten (bis zu 2 Wochen). Der Mac ging während des Abgleichs offline – Zeise, UCI, FilmRaum und Metropolis stammen noch aus dem Vorverkauf der letzten Woche; Kinopolis, Astor, Passage, 3001, Studio, B-Movie, Elbe, Magazin und Schanzenkino fehlen diese Woche. Kinderkino und Schulvorstellungen ausgelassen.",
+ "note": "Abgleich 5.12. (nachgeholt, der Lauf am 3.12. war ausgefallen): Savoy, Abaton, CinemaxX Dammtor, Holi, Passage sowie 3001, Studio, Metropolis, B-Movie und FilmRaum (über Cineville) frisch von den Kinoseiten. Abaton, Passage und Cineville-Kinos meist nur bis Mi 9.12. Zeise, Kinopolis, Astor, UCI, Elbe, Magazin und Schanzenkino fehlen diesmal. Bei Cineville-Kinos ist die Fassung nicht angegeben (meist OmU). Kinderkino und Schulvorstellungen ausgelassen.",
  "items": [
   {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-26",
-   "time": "14:00",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-11-26",
-   "time": "14:30",
-   "version": "DF"
-  },
-  {
-   "title": "Geister",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "15:00",
-   "version": "DF"
-  },
-  {
-   "title": "Watching People Watching Birds",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "15:00",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "Savoy",
-   "date": "2026-11-26",
-   "time": "15:15",
-   "version": "OV",
-   "load": 4
-  },
-  {
    "title": "Wild Horse Nine",
    "cinema": "Holi",
-   "date": "2026-11-26",
-   "time": "16:30",
-   "version": "DF"
-  },
-  {
-   "title": "Helene Weigel - Revolutionärin im Rampenlicht",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Music is a Frame",
-   "cinema": "Metropolis",
-   "date": "2026-11-26",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "17:10",
-   "version": "DF"
-  },
-  {
-   "title": "Minotaurus",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "17:20",
-   "version": "OmU"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Zeise",
-   "date": "2026-11-26",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-26",
-   "time": "18:00",
-   "version": "DF"
-  },
-  {
-   "title": "Ein Ticket für zwei",
-   "cinema": "Savoy",
-   "date": "2026-11-26",
-   "time": "18:00",
-   "version": "OV",
-   "load": 5
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "18:40",
-   "version": "OV"
-  },
-  {
-   "title": "Der Herr der Ringe - Die zwei Türme (Extended Version)",
-   "cinema": "Zeise",
-   "date": "2026-11-26",
-   "time": "19:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "19:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "19:15",
-   "version": "DF"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-11-26",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "19:45",
-   "version": "OmU"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-26",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Brute 1986",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-26",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "20:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Geister",
-   "cinema": "FilmRaum",
-   "date": "2026-11-26",
-   "time": "20:15",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-26",
-   "time": "20:15",
-   "version": "OV",
-   "load": 60
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-26",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Barrio Triste",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "22:10",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "22:10",
-   "version": "DF"
-  },
-  {
-   "title": "The Only Living Pickpocket in New York",
-   "cinema": "Abaton",
-   "date": "2026-11-26",
-   "time": "22:20",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "22:20",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "22:40",
-   "version": "DF"
-  },
-  {
-   "title": "Other Mommy",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-26",
-   "time": "22:50",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-27",
-   "time": "14:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-27",
-   "time": "14:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-27",
-   "time": "15:00",
-   "version": "OV",
-   "load": 2
-  },
-  {
-   "title": "I Am Martin Parr",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "15:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Wildwood",
-   "cinema": "FilmRaum",
-   "date": "2026-11-27",
-   "time": "15:15",
-   "version": "OmU"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-11-27",
-   "time": "16:30",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "17:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Wiener Blues - The Loneliest Man in Town",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-27",
-   "time": "17:20",
-   "version": "DF"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Geister",
-   "cinema": "FilmRaum",
-   "date": "2026-11-27",
-   "time": "18:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-27",
-   "time": "18:30",
-   "version": "OV",
-   "load": 63
-  },
-  {
-   "title": "Parkway Drive: Home",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "18:45",
-   "version": "OV"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "19:00",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "19:45",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-27",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Parkway Drive: Home",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "20:10",
-   "version": "OmU"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "20:10",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "FilmRaum",
-   "date": "2026-11-27",
-   "time": "20:15",
-   "version": "OmU"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "20:20",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-27",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "21:00",
-   "version": "OV"
-  },
-  {
-   "title": "Final Girls Film Fest",
-   "cinema": "Metropolis",
-   "date": "2026-11-27",
-   "time": "21:45",
-   "version": "DF"
-  },
-  {
-   "title": "Barrio Triste",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "22:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Sneak Preview",
-   "cinema": "Savoy",
-   "date": "2026-11-27",
-   "time": "22:00",
-   "version": "OV",
-   "load": 8
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "22:20",
-   "version": "DF"
-  },
-  {
-   "title": "Sneak Preview",
-   "cinema": "Zeise",
-   "date": "2026-11-27",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wholetrain",
-   "cinema": "Zeise",
-   "date": "2026-11-27",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "The Only Living Pickpocket in New York",
-   "cinema": "Abaton",
-   "date": "2026-11-27",
-   "time": "22:45",
-   "version": "OmU"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "22:45",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-27",
-   "time": "23:00",
-   "version": "DF"
-  },
-  {
-   "title": "NAZA",
-   "cinema": "Zeise",
-   "date": "2026-11-28",
-   "time": "10:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-28",
+   "date": "2026-12-05",
    "time": "11:00",
    "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "11:30",
-   "version": "DF"
-  },
-  {
-   "title": "Meeting the Buddha",
-   "cinema": "Zeise",
-   "date": "2026-11-28",
-   "time": "12:15",
-   "version": "DF"
-  },
-  {
-   "title": "Helene Weigel - Revolutionärin im Rampenlicht",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "13:00",
-   "version": "DF"
-  },
-  {
-   "title": "Kevin - Allein zu Haus",
-   "cinema": "Savoy",
-   "date": "2026-11-28",
-   "time": "13:00",
-   "version": "OV",
-   "load": 36
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "13:45",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "14:20",
-   "version": "DF"
-  },
-  {
-   "title": "Wildwood",
-   "cinema": "FilmRaum",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "version": "OmU"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "15:15",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "Savoy",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "version": "OV",
-   "load": 24
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "16:20",
-   "version": "DF"
-  },
-  {
-   "title": "Geister",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "16:50",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "17:10",
-   "version": "DF"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "17:15",
-   "version": "DF"
-  },
-  {
-   "title": "Parkway Drive: Home",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "17:30",
-   "version": "OV"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "17:50",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-28",
-   "time": "18:15",
-   "version": "OV",
-   "load": 54
-  },
-  {
-   "title": "They Shot the Piano Player",
-   "cinema": "Metropolis",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "version": "OmU"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "19:10",
-   "version": "DF"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "19:15",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "19:30",
-   "version": "OmU"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-28",
-   "time": "19:40",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "19:50",
-   "version": "OV"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-28",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "20:25",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-28",
-   "time": "21:45",
-   "version": "OV",
-   "load": 3
-  },
-  {
-   "title": "Barrio Triste",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "22:10",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "22:15",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "22:20",
-   "version": "DF"
-  },
-  {
-   "title": "The Only Living Pickpocket in New York",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "22:45",
-   "version": "OmU"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-28",
-   "time": "22:50",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-28",
-   "time": "23:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Parkway Drive: Home",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-28",
-   "time": "23:00",
-   "version": "OmU"
-  },
-  {
-   "title": "I Am Martin Parr",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "10:50",
-   "version": "OmU"
-  },
-  {
-   "title": "Irans Frauen",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "DF"
-  },
-  {
-   "title": "The King of Comedy",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "DF"
-  },
-  {
-   "title": "Edward mit den Scherenhänden",
-   "cinema": "Savoy",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "OV",
-   "load": 11
-  },
-  {
-   "title": "Leica - Ein Jahrhundert in Bildern",
-   "cinema": "Zeise",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Eternity - Florentina Holzinger",
-   "cinema": "Zeise",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Harry und Sally",
-   "cinema": "Zeise",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "11:45",
-   "version": "DF"
-  },
-  {
-   "title": "Helene Weigel - Revolutionärin im Rampenlicht",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "12:30",
-   "version": "DF"
-  },
-  {
-   "title": "Sinn und Sinnlichkeit",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "13:30",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "13:45",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-29",
-   "time": "13:45",
-   "version": "OV",
-   "load": 39
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "14:40",
-   "version": "DF"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "14:45",
-   "version": "DF"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "16:45",
-   "version": "OmU"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "16:45",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Eternity - Florentina Holzinger",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "17:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "17:15",
-   "version": "DF"
-  },
-  {
-   "title": "Wildwood",
-   "cinema": "Savoy",
-   "date": "2026-11-29",
-   "time": "17:15",
-   "version": "OV",
-   "load": 40
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "17:20",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "version": "OV"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "19:10",
-   "version": "OmU"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "19:35",
-   "version": "OmU"
-  },
-  {
-   "title": "The Only Living Pickpocket in New York",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "19:45",
-   "version": "OmU"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "19:45",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-29",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "20:10",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-29",
-   "time": "20:15",
-   "version": "OV",
-   "load": 4
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "20:20",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-29",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Teufel - Director's Cut",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "21:45",
-   "version": "OmU"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "22:00",
-   "version": "DF"
-  },
-  {
-   "title": "Barrio Triste",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "22:10",
-   "version": "OmU"
-  },
-  {
-   "title": "Digger",
-   "cinema": "Abaton",
-   "date": "2026-11-29",
-   "time": "22:25",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "Other Mommy",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "23:00",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-29",
-   "time": "23:10",
-   "version": "DF"
-  },
-  {
-   "title": "Der Preis des Widerstands",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "11:45",
-   "version": "DF"
-  },
-  {
-   "title": "Übergang",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "12:50",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Savoy",
-   "date": "2026-11-30",
-   "time": "13:45",
-   "version": "OV",
-   "load": 0
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "13:50",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-30",
-   "time": "14:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-30",
-   "time": "14:30",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "16:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-11-30",
-   "time": "16:30",
-   "version": "OV",
-   "load": 3
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-11-30",
-   "time": "16:45",
-   "version": "DF"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Zeise",
-   "date": "2026-11-30",
-   "time": "16:45",
-   "version": "DF"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Barbara Buser - Pionierin der Nachhaltigkeit",
-   "cinema": "Zeise",
-   "date": "2026-11-30",
-   "time": "17:15",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-30",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "18:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "19:15",
-   "version": "DF"
-  },
-  {
-   "title": "Holy Wood Dust",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "19:30",
-   "version": "OmU"
-  },
-  {
-   "title": "Der perfekte Urlaub",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "No Good Men",
-   "cinema": "Zeise",
-   "date": "2026-11-30",
-   "time": "19:30",
-   "version": "OmU"
-  },
-  {
-   "title": "Mr. Turner - Meister des Lichts",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "19:45",
-   "version": "OmU"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "19:45",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-11-30",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "20:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Sneak Preview",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-11-30",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Savoy",
-   "date": "2026-11-30",
-   "time": "20:00",
-   "version": "OmU",
-   "load": 36
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "20:15",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "20:30",
-   "version": "OV"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-11-30",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Sneak Preview",
-   "cinema": "Zeise",
-   "date": "2026-11-30",
-   "time": "21:30",
-   "version": "OV"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "22:00",
-   "version": "OV"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "22:00",
-   "version": "OV"
-  },
-  {
-   "title": "Barrio Triste",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "22:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "Eine letzte Runde",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "22:35",
-   "version": "OmU"
-  },
-  {
-   "title": "The Only Living Pickpocket in New York",
-   "cinema": "Abaton",
-   "date": "2026-11-30",
-   "time": "22:45",
-   "version": "OmU"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "22:50",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "23:00",
-   "version": "DF"
-  },
-  {
-   "title": "Other Mommy",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-11-30",
-   "time": "23:00",
-   "version": "DF"
-  },
-  {
-   "title": "Eine letzte Runde",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "13:00",
-   "version": "OmU"
-  },
-  {
-   "title": "The Mad Dog of Europe",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "13:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-12-01",
-   "time": "14:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wildwood",
-   "cinema": "Savoy",
-   "date": "2026-12-01",
-   "time": "14:00",
-   "version": "OV",
-   "load": 0
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-12-01",
-   "time": "14:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Blutgräfin",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "15:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-12-01",
-   "time": "16:30",
-   "version": "DF"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-12-01",
-   "time": "17:00",
-   "version": "OV",
-   "load": 4
-  },
-  {
-   "title": "Hadoota",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "17:15",
-   "version": "OV"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Zeise",
-   "date": "2026-12-01",
-   "time": "17:15",
-   "version": "DF"
-  },
-  {
-   "title": "Wiener Blues - The Loneliest Man in Town",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "17:25",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "17:45",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-12-01",
-   "time": "18:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "18:30",
-   "version": "OV"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "19:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "19:15",
-   "version": "DF"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "19:20",
-   "version": "OmU"
-  },
-  {
-   "title": "No Good Men",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "19:30",
-   "version": "OmU"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-12-01",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "Der perfekte Urlaub",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "19:40",
-   "version": "DF"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "Zeise",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "version": "OmU"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-12-01",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Liebe braucht keine Ferien",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Liebe braucht keine Ferien",
-   "cinema": "Zeise",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-12-01",
-   "time": "20:30",
-   "version": "DF"
-  },
-  {
-   "title": "Gremlins - Kleine Monster",
-   "cinema": "Savoy",
-   "date": "2026-12-01",
-   "time": "20:30",
-   "version": "OV",
-   "load": 25
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Hail Mary",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "version": "OV"
-  },
-  {
-   "title": "Ramayana: Rise of a Legend",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "version": "OV"
-  },
-  {
-   "title": "Barrio Triste",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "22:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Sneak Preview",
-   "cinema": "Abaton",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "22:40",
-   "version": "OV"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "version": "DF"
-  },
-  {
-   "title": "Other Mommy",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-01",
-   "time": "23:15",
-   "version": "DF"
-  },
-  {
-   "title": "Chopin - Eine Sonate in Paris",
-   "cinema": "Savoy",
-   "date": "2026-12-02",
-   "time": "11:00",
-   "version": "DF",
-   "load": 14
-  },
-  {
-   "title": "Der Preis des Widerstands",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "12:30",
-   "version": "DF"
-  },
-  {
-   "title": "Biermann",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "13:00",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-12-02",
-   "time": "14:00",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "Savoy",
-   "date": "2026-12-02",
-   "time": "14:15",
-   "version": "OV",
-   "load": 0
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-12-02",
-   "time": "14:20",
-   "version": "DF"
-  },
-  {
-   "title": "I Am Martin Parr",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "14:35",
-   "version": "OmU"
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Zeise",
-   "date": "2026-12-02",
-   "time": "14:45",
-   "version": "DF"
-  },
-  {
-   "title": "Vaterland",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "15:15",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "16:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "cinema": "Holi",
-   "date": "2026-12-02",
-   "time": "16:50",
-   "version": "DF"
-  },
-  {
-   "title": "Helene Weigel - Revolutionärin im Rampenlicht",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "17:00",
-   "version": "DF"
-  },
-  {
-   "title": "Wildwood",
-   "cinema": "Savoy",
-   "date": "2026-12-02",
-   "time": "17:00",
-   "version": "OV",
-   "load": 3
-  },
-  {
-   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "17:10",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Holi",
-   "date": "2026-12-02",
-   "time": "17:15",
-   "version": "DF"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Tun & Lassen",
-   "cinema": "Zeise",
-   "date": "2026-12-02",
-   "time": "17:30",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "version": "DF"
-  },
-  {
-   "title": "La Bola Negra",
-   "cinema": "Holi",
-   "date": "2026-12-02",
-   "time": "19:15",
-   "version": "DF"
-  },
-  {
-   "title": "Parallele Leben",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "19:20",
-   "version": "DF"
-  },
-  {
-   "title": "Liebe braucht keine Ferien",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "version": "DF"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "19:40",
-   "version": "OmU"
-  },
-  {
-   "title": "Wie verhext",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "19:40",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "UCI Mundsburg",
-   "date": "2026-12-02",
-   "time": "19:50",
-   "version": "DF"
-  },
-  {
-   "title": "Der perfekte Urlaub",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "FilmRaum",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "version": "OmU"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "Holi",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "version": "DF"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "version": "OV",
-   "load": 7
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "20:20",
-   "version": "DF"
-  },
-  {
-   "title": "Digger",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "21:45",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Teufel - Director's Cut",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "22:15",
-   "version": "OmU"
-  },
-  {
-   "title": "The Only Living Pickpocket in New York",
-   "cinema": "Abaton",
-   "date": "2026-12-02",
-   "time": "22:15",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "Godzilla Minus Zero",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "22:30",
-   "version": "DF"
-  },
-  {
-   "title": "Meine Frau, unsere Schwiegertochter und ich",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "22:40",
-   "version": "DF"
-  },
-  {
-   "title": "I Play Rocky",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "22:50",
-   "version": "DF"
-  },
-  {
-   "title": "How to Rob a Bank",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "23:00",
-   "version": "DF"
-  },
-  {
-   "title": "Other Mommy",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-02",
-   "time": "23:10",
-   "version": "DF"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "Savoy",
-   "date": "2026-12-03",
-   "time": "16:00",
-   "version": "OV",
-   "load": 14
-  },
-  {
-   "title": "Im Umkreis des Paradieses",
-   "cinema": "Abaton",
-   "date": "2026-12-03",
-   "time": "19:30",
-   "version": "OmU"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "Abaton",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "version": "OmU"
-  },
-  {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
-   "cinema": "Savoy",
-   "date": "2026-12-04",
-   "time": "15:00",
-   "version": "OV",
-   "load": 0
-  },
-  {
-   "title": "Double Feature: Dune & Dune: Part Two",
-   "cinema": "CinemaxX Dammtor",
-   "date": "2026-12-04",
-   "time": "18:00",
-   "version": "OV"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema": "Savoy",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "version": "OV",
-   "load": 42
   },
   {
    "title": "Die Tribute von Panem - Sunrise on the Reaping",
@@ -2021,7 +20,63 @@
    "date": "2026-12-05",
    "time": "11:15",
    "version": "OV",
-   "load": 2
+   "load": 30
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Holi",
+   "date": "2026-12-05",
+   "time": "11:30",
+   "version": "DF"
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "FilmRaum",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "version": ""
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "12:45",
+   "version": "DF"
+  },
+  {
+   "title": "Biermann",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "12:45",
+   "version": "DF"
+  },
+  {
+   "title": "Parallele Leben",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "12:50",
+   "version": "DF"
+  },
+  {
+   "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "13:15",
+   "version": "DF"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-05",
+   "time": "13:45",
+   "version": "DF"
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "14:30",
+   "version": "DF"
   },
   {
    "title": "You Can See Everything",
@@ -2029,7 +84,147 @@
    "date": "2026-12-05",
    "time": "14:45",
    "version": "OV",
-   "load": 33
+   "load": 79
+  },
+  {
+   "title": "Zusammen ist man weniger getrennt",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "version": ""
+  },
+  {
+   "title": "Sternbrücke FOREVER",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "version": ""
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-05",
+   "time": "15:15",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "15:15",
+   "version": "DF"
+  },
+  {
+   "title": "Frau Winkler verlässt das Haus",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "15:15",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "15:15",
+   "version": ""
+  },
+  {
+   "title": "Barrio Triste",
+   "cinema": "3001",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "version": ""
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "version": "OmU"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "16:45",
+   "version": "DF"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-05",
+   "time": "16:45",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "17:15",
+   "version": "OmU"
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "Wie verhext",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "FilmRaum",
+   "date": "2026-12-05",
+   "time": "17:15",
+   "version": ""
+  },
+  {
+   "title": "Primetime",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "17:15",
+   "version": ""
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "17:45",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "17:45",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "3001",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "version": ""
   },
   {
    "title": "Met Opera: Samson et Dalila",
@@ -2044,15 +239,393 @@
    "date": "2026-12-05",
    "time": "18:30",
    "version": "OV",
-   "load": 87
+   "load": 95
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "version": ""
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "19:15",
+   "version": "DF"
+  },
+  {
+   "title": "If Pigeons Turned to Gold",
+   "cinema": "B-Movie",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "version": ""
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Holi",
+   "date": "2026-12-05",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "19:45",
+   "version": "OmU"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "19:45",
+   "version": ""
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "19:50",
+   "version": "OmU"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "20:10",
+   "version": "OmU"
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "FilmRaum",
+   "date": "2026-12-05",
+   "time": "20:15",
+   "version": ""
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "version": "OmU"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "version": "OV"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "3001",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "version": ""
+  },
+  {
+   "title": "Ghostbusters – Die Geisterjäger",
+   "cinema": "Metropolis",
+   "date": "2026-12-05",
+   "time": "21:45",
+   "version": ""
+  },
+  {
+   "title": "We Were Here: Voices from the AIDS Years in San Francisco",
+   "cinema": "B-Movie",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "version": ""
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "version": ""
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "22:15",
+   "version": "DF"
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "cinema": "Abaton",
+   "date": "2026-12-05",
+   "time": "22:25",
+   "version": "OmU"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "22:30",
+   "version": "DF"
+  },
+  {
+   "title": "Stille Nacht: Horror Nacht",
+   "cinema": "Studio",
+   "date": "2026-12-05",
+   "time": "22:30",
+   "version": ""
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "22:45",
+   "version": "OV"
+  },
+  {
+   "title": "Other Mommy",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "Mayan",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "version": "OV"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "2m² – Wo ist Dein Platz für die Ewigkeit?",
+   "cinema": "3001",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "version": ""
+  },
+  {
+   "title": "Music is a Frame",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "10:50",
+   "version": "DF"
+  },
+  {
+   "title": "Übergang",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "11:10",
+   "version": "DF"
+  },
+  {
+   "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "12:15",
+   "version": "DF"
+  },
+  {
+   "title": "Vaterland",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "12:15",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "3001",
+   "date": "2026-12-06",
+   "time": "12:30",
+   "version": ""
+  },
+  {
+   "title": "Helene Weigel - Revolutionärin im Rampenlicht",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "12:30",
+   "version": "DF"
+  },
+  {
+   "title": "Sternbrücke FOREVER",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "version": ""
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "13:15",
+   "version": ""
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "13:50",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "14:10",
+   "version": "DF"
   },
   {
    "title": "Gremlins - Kleine Monster",
    "cinema": "Savoy",
    "date": "2026-12-06",
    "time": "14:15",
-   "version": "OV",
-   "load": 17
+   "version": "",
+   "load": 25
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "14:45",
+   "version": "DF"
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "FilmRaum",
+   "date": "2026-12-06",
+   "time": "15:15",
+   "version": ""
+  },
+  {
+   "title": "Alte Liebe",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "15:15",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "15:15",
+   "version": ""
+  },
+  {
+   "title": "Vaterland",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "version": "OmU"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "16:30",
+   "version": "DF"
   },
   {
    "title": "Die Tribute von Panem - Sunrise on the Reaping",
@@ -2060,7 +633,147 @@
    "date": "2026-12-06",
    "time": "16:45",
    "version": "OV",
-   "load": 0
+   "load": 58
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "16:50",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Wie verhext",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "version": ""
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "3001",
+   "date": "2026-12-06",
+   "time": "17:15",
+   "version": ""
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "17:15",
+   "version": "OmU"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "FilmRaum",
+   "date": "2026-12-06",
+   "time": "17:45",
+   "version": ""
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "17:45",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "17:45",
+   "version": "DF"
+  },
+  {
+   "title": "Brazil",
+   "cinema": "B-Movie",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "version": ""
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "version": ""
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "18:45",
+   "version": "DF"
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "19:15",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "19:20",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "19:45",
+   "version": "OmU"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "19:50",
+   "version": "OmU"
+  },
+  {
+   "title": "Wake in Fright",
+   "cinema": "3001",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "version": ""
   },
   {
    "title": "A-Men to That",
@@ -2070,12 +783,237 @@
    "version": "OmU"
   },
   {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "20:15",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Geister",
+   "cinema": "FilmRaum",
+   "date": "2026-12-06",
+   "time": "20:15",
+   "version": ""
+  },
+  {
    "title": "You Can See Everything",
    "cinema": "Savoy",
    "date": "2026-12-06",
    "time": "20:15",
    "version": "OV",
-   "load": 24
+   "load": 62
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "version": "OV"
+  },
+  {
+   "title": "Uncredited – Filmende Bauhäuslerinnen",
+   "cinema": "Metropolis",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "Blood Simple – Eine mörderische Nacht",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "20:45",
+   "version": ""
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Studio",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "version": ""
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "22:15",
+   "version": "DF"
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "cinema": "Abaton",
+   "date": "2026-12-06",
+   "time": "22:20",
+   "version": "OmU"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "22:30",
+   "version": "DF"
+  },
+  {
+   "title": "Godzilla Minus Zero",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "22:30",
+   "version": "DF"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "22:50",
+   "version": "DF"
+  },
+  {
+   "title": "Other Mommy",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-06",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "Savoy",
+   "date": "2026-12-07",
+   "time": "12:45",
+   "version": "OV",
+   "load": 0
+  },
+  {
+   "title": "Die Blutgräfin",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "13:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Music is a Frame",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "13:30",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Holi",
+   "date": "2026-12-07",
+   "time": "14:00",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-07",
+   "time": "14:10",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "Chopin - Eine Sonate in Paris",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "15:15",
+   "version": "DF"
+  },
+  {
+   "title": "Der Preis des Widerstands",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "15:25",
+   "version": "DF"
+  },
+  {
+   "title": "Im Umkreis des Paradieses",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "version": "OmU"
+  },
+  {
+   "title": "Sternbrücke FOREVER",
+   "cinema": "Studio",
+   "date": "2026-12-07",
+   "time": "15:45",
+   "version": ""
+  },
+  {
+   "title": "2m² – Wo ist Dein Platz für die Ewigkeit?",
+   "cinema": "3001",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "version": ""
+  },
+  {
+   "title": "Primetime",
+   "cinema": "Studio",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "version": ""
   },
   {
    "title": "You Can See Everything",
@@ -2083,7 +1021,569 @@
    "date": "2026-12-07",
    "time": "16:15",
    "version": "OmU",
-   "load": 0
+   "load": 12
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Holi",
+   "date": "2026-12-07",
+   "time": "16:30",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Studio",
+   "date": "2026-12-07",
+   "time": "16:30",
+   "version": ""
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-07",
+   "time": "16:50",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "Wie verhext",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "Things to Come",
+   "cinema": "Metropolis",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "version": ""
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "Parallele Leben",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "17:20",
+   "version": "OmU"
+  },
+  {
+   "title": "Barrio Triste",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "version": "OmU"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "Geister",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "FilmRaum",
+   "date": "2026-12-07",
+   "time": "17:45",
+   "version": ""
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Studio",
+   "date": "2026-12-07",
+   "time": "17:45",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "3001",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "version": ""
+  },
+  {
+   "title": "Down and Out in Paris",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "version": "DF"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Studio",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "version": ""
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "version": "DF"
+  },
+  {
+   "title": "Sneak Preview",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "19:15",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Holi",
+   "date": "2026-12-07",
+   "time": "19:20",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "version": "OmU"
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "version": "DF"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "19:45",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Nightwatch: Demons are Forever",
+   "cinema": "Metropolis",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-07",
+   "time": "20:15",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "FilmRaum",
+   "date": "2026-12-07",
+   "time": "20:15",
+   "version": ""
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "version": "OV"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "Sneak Preview",
+   "cinema": "Passage",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "version": "OV"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "3001",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "version": ""
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "22:20",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "22:30",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "22:30",
+   "version": "OV"
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "Other Mommy",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-07",
+   "time": "23:15",
+   "version": "DF"
+  },
+  {
+   "title": "Ein Talent fürs Morden",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "13:15",
+   "version": "OmU"
+  },
+  {
+   "title": "Holy Wood Dust",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "13:15",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Savoy",
+   "date": "2026-12-08",
+   "time": "13:15",
+   "version": "OV",
+   "load": 1
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Holi",
+   "date": "2026-12-08",
+   "time": "14:00",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-08",
+   "time": "14:20",
+   "version": "DF"
+  },
+  {
+   "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "14:45",
+   "version": "DF"
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "Alte Liebe",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "NAZA",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "version": "OmU"
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "FilmRaum",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "version": ""
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-08",
+   "time": "16:40",
+   "version": "DF"
+  },
+  {
+   "title": "Down and Out in Paris",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "Wildwood",
+   "cinema": "Savoy",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "version": "OV",
+   "load": 5
+  },
+  {
+   "title": "Wie verhext",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "Bearcave",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "17:20",
+   "version": "OmU"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "3001",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "version": ""
+  },
+  {
+   "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "Geister",
+   "cinema": "FilmRaum",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Im Kreise der Lieben",
+   "cinema": "Metropolis",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "version": ""
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "19:15",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Holi",
+   "date": "2026-12-08",
+   "time": "19:15",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "19:20",
+   "version": "OmU"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "19:45",
+   "version": "OmU"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "19:50",
+   "version": "OmU"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "3001",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "version": ""
+  },
+  {
+   "title": "Sargnagel – Der Film",
+   "cinema": "B-Movie",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "version": ""
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Holi",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "version": "DF"
   },
   {
    "title": "Eyes Wide Shut",
@@ -2091,130 +1591,852 @@
    "date": "2026-12-08",
    "time": "20:00",
    "version": "OV",
+   "load": 54
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "FilmRaum",
+   "date": "2026-12-08",
+   "time": "20:15",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-08",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "20:30",
+   "version": "OV"
+  },
+  {
+   "title": "Die Chroniken von Narnia: Der König von Narnia",
+   "cinema": "Metropolis",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "version": ""
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "22:10",
+   "version": "OmU"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "22:15",
+   "version": "DF"
+  },
+  {
+   "title": "Sneak Preview",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "22:30",
+   "version": "OmU"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "22:30",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "22:45",
+   "version": "DF"
+  },
+  {
+   "title": "Barrio Triste",
+   "cinema": "Abaton",
+   "date": "2026-12-08",
+   "time": "22:50",
+   "version": "OmU"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "23:00",
+   "version": "DF"
+  },
+  {
+   "title": "Other Mommy",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-08",
+   "time": "23:10",
+   "version": "DF"
+  },
+  {
+   "title": "Watching People Watching Birds",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "12:50",
+   "version": "DF"
+  },
+  {
+   "title": "Vaterland",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "13:15",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Holi",
+   "date": "2026-12-09",
+   "time": "14:00",
+   "version": "DF"
+  },
+  {
+   "title": "I Am Martin Parr",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "14:10",
+   "version": "OmU"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Holi",
+   "date": "2026-12-09",
+   "time": "14:20",
+   "version": "DF"
+  },
+  {
+   "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "14:45",
+   "version": "DF"
+  },
+  {
+   "title": "Parallele Leben",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "14:50",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "Frau Winkler verlässt das Haus",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "version": "OmU"
+  },
+  {
+   "title": "Behemoth! Stücke eines Lebens",
+   "cinema": "Holi",
+   "date": "2026-12-09",
+   "time": "16:30",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "Savoy",
+   "date": "2026-12-09",
+   "time": "16:30",
+   "version": "OV",
+   "load": 3
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Holi",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "17:10",
+   "version": "DF"
+  },
+  {
+   "title": "The Story of the Baltic University",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "17:15",
+   "version": "OV"
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "17:15",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "17:20",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "3001",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "version": ""
+  },
+  {
+   "title": "Wie verhext",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "Schöne Seelen",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "version": "DF"
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "17:45",
+   "version": "OmU"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "FilmRaum",
+   "date": "2026-12-09",
+   "time": "17:45",
+   "version": ""
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "version": "DF"
+  },
+  {
+   "title": "Das Massaker von Katyn",
+   "cinema": "Metropolis",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "19:40",
+   "version": "DF"
+  },
+  {
+   "title": "Wild Horse Nine",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "19:45",
+   "version": "OmU"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "19:45",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "19:45",
+   "version": "OmU"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "3001",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "version": ""
+  },
+  {
+   "title": "Kein Land für Niemand",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Savoy",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "version": "OV",
    "load": 36
+  },
+  {
+   "title": "Der perfekte Urlaub",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Ebenezer - Eine Weihnachtsgeschichte",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "FilmRaum",
+   "date": "2026-12-09",
+   "time": "20:15",
+   "version": ""
+  },
+  {
+   "title": "La Bola Negra",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Passage",
+   "date": "2026-12-09",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Meine Frau, unsere Schwiegertochter und ich",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "20:45",
+   "version": "OV"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "version": "DF"
+  },
+  {
+   "title": "Asphaltrennen",
+   "cinema": "Metropolis",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "version": ""
+  },
+  {
+   "title": "Digger",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "22:15",
+   "version": "OmU"
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "22:25",
+   "version": "DF"
+  },
+  {
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "22:30",
+   "version": "DF"
+  },
+  {
+   "title": "Barrio Triste",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "22:45",
+   "version": "OmU"
+  },
+  {
+   "title": "Die Verfluchten (1960)",
+   "cinema": "Abaton",
+   "date": "2026-12-09",
+   "time": "22:50",
+   "version": "OmU"
+  },
+  {
+   "title": "I Play Rocky",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "23:10",
+   "version": "DF"
+  },
+  {
+   "title": "Other Mommy",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "23:10",
+   "version": "DF"
+  },
+  {
+   "title": "Violent Night - Eine tödliche Bescherung",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-09",
+   "time": "23:15",
+   "version": "DF"
+  },
+  {
+   "title": "Ein Amerikaner in Paris",
+   "cinema": "Metropolis",
+   "date": "2026-12-10",
+   "time": "15:00",
+   "version": ""
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Savoy",
+   "date": "2026-12-10",
+   "time": "16:30",
+   "version": "OV",
+   "load": 1
+  },
+  {
+   "title": "No Good Men",
+   "cinema": "FilmRaum",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "version": ""
+  },
+  {
+   "title": "Die Reise ins Labyrinth",
+   "cinema": "Metropolis",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "version": ""
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "FilmRaum",
+   "date": "2026-12-10",
+   "time": "20:15",
+   "version": ""
+  },
+  {
+   "title": "Stirb langsam",
+   "cinema": "Savoy",
+   "date": "2026-12-10",
+   "time": "20:15",
+   "version": "OV",
+   "load": 60
+  },
+  {
+   "title": "You Can See Everything",
+   "cinema": "Savoy",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "version": "OV",
+   "load": 12
+  },
+  {
+   "title": "Sneak Preview",
+   "cinema": "Savoy",
+   "date": "2026-12-11",
+   "time": "22:15",
+   "version": "DF",
+   "load": 2
+  },
+  {
+   "title": "Little Women",
+   "cinema": "Savoy",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "version": "DF",
+   "load": 55
+  },
+  {
+   "title": "Das Verschwinden des Josef Mengele",
+   "cinema": "Abaton",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "version": "DF"
+  },
+  {
+   "title": "Die Liebe zum Leben",
+   "cinema": "Abaton",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "version": "DF"
+  },
+  {
+   "title": "Ist das Leben nicht schön?",
+   "cinema": "Savoy",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "version": "OV",
+   "load": 32
+  },
+  {
+   "title": "Die Heilung - Eine Geschichte vom Weitermachen",
+   "cinema": "Abaton",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "version": "DF"
+  },
+  {
+   "title": "NT Live: Fleabag",
+   "cinema": "Savoy",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "version": "",
+   "load": 91
+  },
+  {
+   "title": "Die letzte Vorstellung",
+   "cinema": "Abaton",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "version": "OmU"
+  },
+  {
+   "title": "Refuge",
+   "cinema": "Abaton",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "version": "OmU"
+  },
+  {
+   "title": "NT Live: Fleabag",
+   "cinema": "Savoy",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "version": "",
+   "load": 69
+  },
+  {
+   "title": "Sternbrücke FOREVER",
+   "cinema": "3001",
+   "date": "2026-12-14",
+   "time": "20:30",
+   "version": ""
+  },
+  {
+   "title": "Pan's Labyrinth",
+   "cinema": "Metropolis",
+   "date": "2026-12-15",
+   "time": "16:30",
+   "version": ""
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-15",
+   "time": "19:15",
+   "version": "OV"
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "Abaton",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "version": "OmU"
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Dune: Teil 3 (Early Fan Preview)",
+   "cinema": "Savoy",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "version": "OV",
+   "load": 99
+  },
+  {
+   "title": "Ghostbusters – Die Geisterjäger",
+   "cinema": "Metropolis",
+   "date": "2026-12-15",
+   "time": "21:15",
+   "version": ""
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-15",
+   "time": "22:40",
+   "version": "DF"
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-15",
+   "time": "23:00",
+   "version": "OV"
+  },
+  {
+   "title": "Lieblingsmenschen",
+   "cinema": "Savoy",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "version": "",
+   "load": 53
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "Savoy",
+   "date": "2026-12-16",
+   "time": "16:30",
+   "version": "OV",
+   "load": 83
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "version": "DF"
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "version": "OV"
+  },
+  {
+   "title": "Afterimage",
+   "cinema": "Metropolis",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "version": ""
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "version": "DF"
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "cinema": "Savoy",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "version": "OV",
+   "load": 99
+  },
+  {
+   "title": "Dune: Teil 3",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-16",
+   "time": "20:15",
+   "version": "DF"
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-16",
+   "time": "20:30",
+   "version": "DF"
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "cinema": "CinemaxX Dammtor",
+   "date": "2026-12-16",
+   "time": "21:00",
+   "version": "DF"
+  },
+  {
+   "title": "Die Faust im Nacken",
+   "cinema": "Metropolis",
+   "date": "2026-12-16",
+   "time": "21:30",
+   "version": ""
   }
  ],
  "tipps": [
   {
    "title": "Digger",
-   "running": true,
-   "where": "Abaton (OmU), So 29.11. / Mi 2.12. spät",
-   "why": "Läuft weiter, nur spät.",
-   "lane": "fit",
    "director": "Alejandro G. Iñárritu",
-   "year": 2026
-  },
-  {
-   "title": "Die Teufel - Director's Cut",
+   "year": 2026,
    "running": true,
-   "where": "Abaton (OmU), So 29.11. / Mi 2.12. spät",
-   "why": "Zwei neue Spätvorstellungen.",
-   "lane": "fit",
-   "director": "Ken Russell",
-   "year": 1971
-  },
-  {
-   "title": "La Bola Negra",
-   "running": true,
-   "where": "Abaton täglich (OmU), Holi, Savoy Mo 30.11. 20:00",
-   "why": "155 Minuten, Regiepreis in Cannes.",
-   "lane": "fit",
-   "director": "Javier Calvo, Javier Ambrossi",
-   "year": 2026
+   "where": "Abaton (OmU), Mi 9.12. 22:15",
+   "why": "Seltene Spätvorstellung.",
+   "lane": "fit"
   },
   {
    "title": "You Can See Everything",
-   "running": true,
-   "where": "Abaton ab 3.12. (OmU), Savoy (OV), Holi",
-   "why": "Regulärer Start am 3.12.",
-   "lane": "fit",
    "director": "Nathan Fielder, Lance Oppenheim",
-   "year": 2026
+   "year": 2026,
+   "running": true,
+   "where": "Abaton (OmU), Savoy (OV), Passage, Studio, Holi",
+   "why": "Jetzt regulär im Kino.",
+   "lane": "fit"
+  },
+  {
+   "title": "Primetime",
+   "director": "Lance Oppenheim",
+   "year": 2026,
+   "running": true,
+   "where": "Studio, Sa 5.12. 17:15 / Mo 7.12. 16:00",
+   "why": "Pattinson als Chris Hansen.",
+   "lane": "fit"
+  },
+  {
+   "title": "La Bola Negra",
+   "director": "Javier Calvo, Javier Ambrossi",
+   "year": 2026,
+   "running": true,
+   "where": "Abaton (OmU), 3001, Studio, FilmRaum, Passage, Holi",
+   "why": "155 Minuten, Regiepreis in Cannes.",
+   "lane": "fit"
+  },
+  {
+   "title": "Die Verfluchten (1960)",
+   "director": "Roger Corman",
+   "year": 1960,
+   "running": true,
+   "where": "Abaton (OmU), Mi 9.12. 22:50",
+   "why": "Corman-Poe-Verfilmung mit Vincent Price.",
+   "lane": "fit"
   },
   {
    "title": "I Am Martin Parr",
-   "running": true,
-   "where": "Abaton (OmU), tagsüber",
-   "why": "Foto-Doku über Martin Parr.",
-   "lane": "fit",
    "director": "Lee Shulman",
-   "year": 2024
-  },
-  {
-   "title": "Holy Wood Dust",
+   "year": 2024,
    "running": true,
-   "where": "Abaton (OmU), Mo 30.11. 19:30 mit Gast",
-   "why": "Neuer Film von Victor Kossakovsky.",
+   "where": "Abaton (OmU), Mi 9.12. 14:10",
+   "why": "Foto-Doku über Martin Parr.",
    "lane": "fit"
-  },
-  {
-   "title": "Mr. Turner - Meister des Lichts",
-   "running": true,
-   "where": "Abaton (OmU), Mo 30.11. 19:45 mit Gast",
-   "why": "Maler-Biografie.",
-   "lane": "fit",
-   "director": "Mike Leigh",
-   "year": 2014
-  },
-  {
-   "title": "Barrio Triste",
-   "running": true,
-   "where": "Abaton (OmU), täglich spät",
-   "why": "Neu: Medellín Ende der 80er, seltsame Lichter am Himmel.",
-   "lane": "fit"
-  },
-  {
-   "title": "Double Feature: Dune & Dune: Part Two",
-   "running": true,
-   "where": "CinemaxX Dammtor Fr 4.12. / Savoy Sa 5.12. (OV)",
-   "why": "Zum Einstimmen auf Teil 3.",
-   "lane": "big",
-   "director": "Denis Villeneuve"
   },
   {
    "title": "Eyes Wide Shut",
+   "director": "Stanley Kubrick",
+   "year": 1999,
    "running": true,
    "where": "Savoy (OV), Di 8.12. 20:00",
    "why": "Kubrick-Re-Release.",
-   "lane": "big",
-   "director": "Stanley Kubrick",
-   "year": 1999
+   "lane": "big"
   },
   {
-   "title": "Gremlins - Kleine Monster",
+   "title": "Stirb langsam",
+   "director": "John McTiernan",
+   "year": 1988,
    "running": true,
-   "where": "Savoy (OV), Di 1.12. / So 6.12.",
-   "why": "Kult-Re-Release.",
-   "lane": "big",
-   "director": "Joe Dante",
-   "year": 1984
+   "where": "Savoy (OV), Do 10.12. 20:15",
+   "why": "Weihnachts-Actionklassiker.",
+   "lane": "big"
   },
   {
-   "title": "The King of Comedy",
+   "title": "Blood Simple – Eine mörderische Nacht",
+   "director": "Joel & Ethan Coen",
+   "year": 1984,
    "running": true,
-   "where": "Abaton (OmU), So 29.11. 11:00",
-   "why": "Scorsese als Matinee.",
-   "lane": "big",
-   "director": "Martin Scorsese",
-   "year": 1982
+   "where": "Studio, So 6.12. 20:45",
+   "why": "Das Coen-Debüt.",
+   "lane": "big"
   },
   {
-   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "title": "Wake in Fright",
+   "director": "Ted Kotcheff",
+   "year": 1971,
    "running": true,
-   "where": "überall, Savoy (OV)",
-   "why": "Der Blockbuster der Saison.",
-   "lane": "big",
-   "director": "Francis Lawrence",
-   "year": 2026
+   "where": "3001, So 6.12. 20:00",
+   "why": "Australischer Kult-Albtraum.",
+   "lane": "big"
   },
   {
-   "title": "Godzilla Minus Zero",
+   "title": "Brazil",
+   "director": "Terry Gilliam",
+   "year": 1985,
    "running": true,
-   "where": "CinemaxX Dammtor",
-   "why": "Japanisches Monsterkino.",
-   "lane": "big",
-   "director": "Takashi Yamazaki",
-   "year": 2026
+   "where": "B-Movie, So 6.12. 18:00",
+   "why": "Gilliams Dystopie-Klassiker.",
+   "lane": "big"
+  },
+  {
+   "title": "Asphaltrennen",
+   "director": "Monte Hellman",
+   "year": 1971,
+   "running": true,
+   "where": "Metropolis, Mi 9.12. 21:30",
+   "why": "Kult-Roadmovie.",
+   "lane": "big"
   },
   {
    "title": "Dune: Teil 3",
@@ -2222,17 +2444,15 @@
    "year": 2026,
    "lane": "soon",
    "deStart": "2026-12-17",
-   "where": "Preview Di 15.12. Abaton (OmU)",
+   "where": "Previews Di 15.12. Savoy / Abaton",
    "why": "Abschluss der Trilogie."
   },
   {
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "director": "David Fincher",
-   "year": 2026,
+   "title": "Avengers: Doomsday",
    "lane": "soon",
-   "deStart": "2026-11-26",
-   "where": "nur IMAX, 2 Wochen",
-   "why": "Fincher verfilmt Tarantino. Ab 23.12. auf Netflix."
+   "deStart": "2026-12-16",
+   "where": "Savoy (OV), CinemaxX Dammtor",
+   "why": "Der Blockbuster zum Jahresende."
   },
   {
    "title": "Werwulf",
