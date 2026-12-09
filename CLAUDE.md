@@ -16,7 +16,7 @@ Jans Kino-Watchlist für Hamburger Programmkinos. Antworte Jan immer auf **Deuts
    - `index.html` – statische App; Watchlists/Profile/Vormerkungen in Supabase (Projekt `kinozettel`), Zugriff nur über RPCs `kz_me`, `kz_add_film`, `kz_set_status`, `kz_save_profile`, `kz_plan`, `kz_unplan` mit dem öffentlichen Publishable Key
    - `data/programm.json` – `items` (title, cinema, date, time, version, optional load) + `tipps` (wie Vorschläge, aber **ohne** Jans Kalenderinfos)
    - `data/filme.json` – Inhaltsangaben `{t, d, y, s, a}`
-   - `.github/workflows/keepalive.yml` – pingt Supabase alle 3 Tage, sonst pausiert das Gratis-Projekt nach 7 Tagen
+   - `.github/workflows/keepalive.yml` – pingt Supabase 2× täglich mit Schreibzugriff (`kz_ping`, `sql/keepalive.sql`); schlägt der Lauf fehl, mailt GitHub
 
 ## Wöchentlicher Abgleich
 Geplanter Task „Kinozettel Wochenabgleich“, mittwochs 10:07 (Europe/Berlin), läuft in Jans Claude-Session und braucht den **eingebauten Browser der Claude-Desktop-App** (Mac muss an sein). Ablauf und Kino-Rezepte: `docs/abgleich-rezepte.md`; Build: `python3 tools/build_programm.py ORDNER VON BIS "Notiz"`.
