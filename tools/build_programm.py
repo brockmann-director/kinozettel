@@ -46,7 +46,7 @@ for x in uniq:
     if x["cinema"] not in C: C.append(x["cinema"])
     r.append(f'{T.index(x["title"])},{C.index(x["cinema"])},{x["date"][5:7]}{x["date"][8:]},{x["time"].replace(":","")},{V.index(x["version"])}')
 
-now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:00Z")
+now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:00Z")
 window = {"from": f"{year}-{von[:2]}-{von[2:]}", "to": f"{year}-{bis[:2]}-{bis[2:]}"}
 compact = {"updatedAt": now, "window": window, "year": year, "note": note, "t": T, "c": C, "v": V, "r": ";".join(r)}
 pathlib.Path(src, "compact.json").write_text(json.dumps(compact, ensure_ascii=False))

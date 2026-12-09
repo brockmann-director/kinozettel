@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:00:00Z",
+ "updatedAt": "2026-12-09T09:45:00Z",
  "note": "Kurze Inhaltsangaben, eigene Worte. Zuordnung über den Titel (unscharf).",
  "items": [
   {
@@ -442,6 +442,27 @@
    "d": "Peter Bogdanovich",
    "y": 1971,
    "s": "Jugendliche in einer sterbenden texanischen Kleinstadt Anfang der 1950er, deren Kino bald schließt. Schwarzweiß-Klassiker mit Jeff Bridges."
+  },
+  {
+   "t": "Mad Max: Fury Road",
+   "d": "George Miller",
+   "y": 2015,
+   "s": "In einer postapokalyptischen Wüste flieht Imperator Furiosa (Charlize Theron) mit den Frauen eines Warlords; Max (Tom Hardy) gerät zwischen die Fronten. Fast durchgehende Verfolgungsjagd, sechs Oscars."
+  },
+  {
+   "t": "Frühling für Hitler",
+   "a": [
+    "The Producers"
+   ],
+   "d": "Mel Brooks",
+   "y": 1967,
+   "s": "Ein abgehalfterter Broadway-Produzent und sein Buchhalter wollen mit einem garantierten Flop reich werden – einem Musical über Hitler. Mel Brooks' Regiedebüt, Oscar fürs Drehbuch."
+  },
+  {
+   "t": "The Holdovers",
+   "d": "Alexander Payne",
+   "y": 2023,
+   "s": "Weihnachten 1970 in einem Internat in Neuengland: Ein ungeliebter Lehrer (Paul Giamatti) muss über die Ferien auf einen Schüler aufpassen, der nicht nach Hause kann. Da'Vine Joy Randolph gewann den Oscar als Köchin."
   }
  ]
 }
