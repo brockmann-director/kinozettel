@@ -1,6 +1,12 @@
 # Status Kinozettel HH
 
-_Zuletzt aktualisiert: Sa 5.12.2026_
+_Zuletzt aktualisiert: Mi 9.12.2026_
+
+## Abgleich 9.12.2026 – nur teilweise
+- Mac um 10:07 nicht erreichbar → ohne Browser, über Web-Abruf (kinoprogramm.com, das-passage.de).
+- Frisch: Passage (bis 15.12.), Zeise (bis 22.12.), Holi (bis 16.12.), Savoy-Vorverkauf Dune 3/Avengers. Übrige Kinos vom 5.12.
+- Kalender, Vorschläge, Inhaltsangaben, Streaming nicht aktualisiert → beim nächsten Lauf mit Browser nachholen (von Hand starten, sobald der Mac an ist).
+- Web-Abruf-Erfahrungen: Abaton- und Savoy-Seiten kommen über WebFetch nur als alte Zwischenkopie bzw. zu groß; kinoprogramm.com-Seite von 3001 lieferte verdrehte Daten.
 
 ## Letzter Abgleich – 5.12.2026 (nachgeholt)
 - Programm 5.–16.12. für **alle 17 Profilkinos** direkt von den Kinoseiten bzw. Buchungssystemen (602 Vorstellungen, 113 Titel). Kleinere Kinos meist bis Mi 9.12., danach nur Vorverkauf.
