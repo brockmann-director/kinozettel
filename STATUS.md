@@ -1,6 +1,9 @@
 # Status Kinozettel HH
 
-_Zuletzt aktualisiert: Mi 9.12.2026_
+_Zuletzt aktualisiert: Mi 16.12.2026_
+
+## Abgleich 16.12.2026 – ausgefallen
+- Mac um 10:07 offline, Web-Abruf ohne Freigabe nicht möglich. Programm steht weiter auf dem 9.12. (ab 17.12. fast nur Dune 3/Avengers). Notiz in der App gesetzt, Jan per Push informiert. Von Hand nachholen.
 
 ## Abgleich 9.12.2026 – vollständig (von Hand nachgeholt, 10:15)
 - Automatischer Lauf um 10:07 lief ohne Mac nur teilweise; danach von Hand komplett über den Browser.
