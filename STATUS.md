@@ -1,6 +1,14 @@
 # Status Kinozettel HH
 
-_Zuletzt aktualisiert: Mi 16.12.2026_
+_Zuletzt aktualisiert: Fr 18.12.2026_
+
+## Abgleich 18.12.2026 – vollständig (von Hand nachgeholt)
+- Alle 17 Kinos über den Browser: 1310 Vorstellungen, 95 Titel, Zeitraum 18.–29.12. Abaton, Passage, Zeise und die Cineville-Kinos haben meist nur Termine bis 23./24.12., Magazin (kinoprogramm.com, nur 7 Tage sichtbar) bis 24.12.
+- UCI-Rezept repariert: Filmtitel = letzte `h2` vor der jeweiligen Tabelle → Dune 3 und Avengers sind jetzt dabei.
+- Kinopolis: Datumslabels „So. 20.12.“ korrekt als MMDD lesen (Monat = Zeichen 7–8, Tag = 4–5); Programm über `/hh/programm` + `/woche-2`, Wochen werden pro Film über `.prog-nav__item` zugeordnet.
+- Kalender → meta/availability (18.–29.12.), Vorschläge/Tipps neu, 7 Inhaltsangaben (Blue Velvet, Das Boot DC, Miller's Crossing, Misery, The Sadness, Lebewohl meine Konkubine, Das Fenster zum Hof).
+- Streaming: Primetime ab 24.12. und Digger ab 28.12. zum Kauf bei maxdome (laut JustWatch), Hope weiter nicht verfügbar.
+- Für Wiederholungen/Neue Filme ohne belegbare Quelle (z. B. Fjord, The Only Living Pickpocket) keine Inhaltsangabe angelegt.
 
 ## Abgleich 16.12.2026 – ausgefallen
 - Mac um 10:07 offline, Web-Abruf ohne Freigabe nicht möglich. Programm steht weiter auf dem 9.12. (ab 17.12. fast nur Dune 3/Avengers). Notiz in der App gesetzt, Jan per Push informiert. Von Hand nachholen.
@@ -8,7 +16,7 @@ _Zuletzt aktualisiert: Mi 16.12.2026_
 ## Abgleich 9.12.2026 – vollständig (von Hand nachgeholt, 10:15)
 - Automatischer Lauf um 10:07 lief ohne Mac nur teilweise; danach von Hand komplett über den Browser.
 - 887 Vorstellungen, 106 Titel, 16 Kinos (B-Movie ohne Termine). Kalender, Vorschläge, Tipps, Inhaltsangaben aktualisiert.
-- UCI: Dune 3/Avengers fehlen (Seite listet sie mit doppelten Überschriften, Rezept filtert sie raus) – beim nächsten Lauf prüfen.
+- UCI: Dune 3/Avengers fehlten (am 18.12. behoben).
 - Ohne Browser taugt der Web-Abruf nur für Passage, Zeise, Holi; Abaton und Savoy kommen dort nur als alte Kopien, 3001 lieferte verdrehte Daten.
 
 ## Supabase (9.12.)
