@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:00:00Z",
+ "updatedAt": "2026-12-23T10:00:00Z",
  "note": "Kurze Inhaltsangaben, eigene Worte. Zuordnung über den Titel (unscharf).",
  "items": [
   {
@@ -505,6 +505,54 @@
    "d": "Alfred Hitchcock",
    "y": 1954,
    "s": "Ein Fotograf mit Gipsbein (James Stewart) beobachtet die Nachbarn im Hinterhof und glaubt, einen Mord gesehen zu haben – mit Grace Kelly."
+  },
+  {
+   "t": "Die Faust im Nacken",
+   "d": "Elia Kazan",
+   "y": 1954,
+   "s": "Ein Ex-Boxer (Marlon Brando) arbeitet für eine korrupte Hafengewerkschaft in New Jersey und muss sich entscheiden, ob er gegen sie aussagt. Acht Oscars, darunter bester Film."
+  },
+  {
+   "t": "Krampus",
+   "d": "Michael Dougherty",
+   "y": 2015,
+   "s": "Horrorkomödie: Ein Junge verliert den Glauben an Weihnachten – und ruft damit den Krampus auf den Plan, der seine zerstrittene Familie heimsucht."
+  },
+  {
+   "t": "Der unsichtbare Dritte",
+   "d": "Alfred Hitchcock",
+   "y": 1959,
+   "s": "Ein Werbemann (Cary Grant) wird für einen Spion gehalten und quer durch die USA gejagt – mit der Flugzeugszene im Maisfeld und dem Finale am Mount Rushmore."
+  },
+  {
+   "t": "The Big Lebowski",
+   "d": "Joel & Ethan Coen",
+   "y": 1998,
+   "s": "Der Dude (Jeff Bridges) wird mit einem gleichnamigen Millionär verwechselt und stolpert in eine Entführungsgeschichte – Kultkomödie mit John Goodman."
+  },
+  {
+   "t": "Metropolis (1927)",
+   "d": "Fritz Lang",
+   "y": 1927,
+   "s": "Stummfilm-Klassiker über eine Zukunftsstadt, in der die Arbeiter unter der Erde schuften, während die Elite oben lebt – mit der berühmten Maschinen-Maria."
+  },
+  {
+   "t": "The Lost Boys",
+   "d": "Joel Schumacher",
+   "y": 1987,
+   "s": "Zwei Brüder ziehen ins kalifornische Santa Carla und geraten an eine Gang jugendlicher Vampire – mit Kiefer Sutherland."
+  },
+  {
+   "t": "Carrie - Des Satans jüngste Tochter",
+   "d": "Brian De Palma",
+   "y": 1976,
+   "s": "Nach Stephen King: Eine gemobbte Schülerin (Sissy Spacek) entdeckt telekinetische Kräfte, der Abschlussball endet in einer Katastrophe."
+  },
+  {
+   "t": "Der Zauberer von Oz",
+   "d": "Victor Fleming",
+   "y": 1939,
+   "s": "Ein Tornado trägt Dorothy (Judy Garland) ins Land Oz, wo sie mit Vogelscheuche, Blechmann und Löwe den Zauberer sucht."
   }
  ]
 }

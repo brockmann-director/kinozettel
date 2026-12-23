@@ -1,9 +1,14 @@
 # Status Kinozettel HH
 
-_Zuletzt aktualisiert: Mi 23.12.2026_
+_Zuletzt aktualisiert: Mi 23.12.2026 (10:15)_
 
-## Abgleich 23.12.2026 – ausgefallen
-- Mac um 10:07 offline, Web-Abruf ohne Freigabe nicht möglich. Programm steht weiter auf dem 18.12. (Multiplexe bis 29.12., kleine Kinos meist nur bis 23./24.12.). Notiz in der App gesetzt, Jan per Push informiert. Nächster Lauf: Mi 30.12. 10:07.
+## Abgleich 23.12.2026 – vollständig (von Hand um 10:14 nachgeholt)
+- Automatischer Lauf um 10:07 ohne Mac ausgefallen, kurz danach von Jan von Hand gestartet.
+- 1451 Vorstellungen, 95 Titel, 16 Kinos (B-Movie ohne Termine), Zeitraum 23.12.–5.1.
+- **Jahreswechsel:** `tools/build_programm.py` kann jetzt Zeiträume über Silvester (VON > BIS, z. B. 1223 0105); Januardaten bekommen das Folgejahr. Die App-Seite rechnet im Kompaktformat schon selbst (`md < window.from` → Jahr + 1), `year` bleibt das Startjahr.
+- Cineville: Datumslabels nach einer Woche sind „(1-1)“ mit einstelligen Zahlen – Regex muss `\d{1,2}` nehmen (Metropolis bis 4.1. drin).
+- Kalender, Vorschläge/Tipps, 8 Inhaltsangaben (Faust im Nacken, Krampus, Der unsichtbare Dritte, Big Lebowski, Metropolis 1927, Lost Boys, Carrie, Zauberer von Oz), Streaming (Primetime ab 24.12., Digger ab 28.12. bei maxdome; Hope weiter nicht im Stream).
+- Nächster Lauf: Mi 30.12. 10:07.
 
 ## Abgleich 18.12.2026 – vollständig (von Hand nachgeholt)
 - Alle 17 Kinos über den Browser: 1310 Vorstellungen, 95 Titel, Zeitraum 18.–29.12. Abaton, Passage, Zeise und die Cineville-Kinos haben meist nur Termine bis 23./24.12., Magazin (kinoprogramm.com, nur 7 Tage sichtbar) bis 24.12.
