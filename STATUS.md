@@ -1,6 +1,9 @@
 # Status Kinozettel HH
 
-_Zuletzt aktualisiert: Fr 18.12.2026_
+_Zuletzt aktualisiert: Mi 23.12.2026_
+
+## Abgleich 23.12.2026 – ausgefallen
+- Mac um 10:07 offline, Web-Abruf ohne Freigabe nicht möglich. Programm steht weiter auf dem 18.12. (Multiplexe bis 29.12., kleine Kinos meist nur bis 23./24.12.). Notiz in der App gesetzt, Jan per Push informiert. Nächster Lauf: Mi 30.12. 10:07.
 
 ## Abgleich 18.12.2026 – vollständig (von Hand nachgeholt)
 - Alle 17 Kinos über den Browser: 1310 Vorstellungen, 95 Titel, Zeitraum 18.–29.12. Abaton, Passage, Zeise und die Cineville-Kinos haben meist nur Termine bis 23./24.12., Magazin (kinoprogramm.com, nur 7 Tage sichtbar) bis 24.12.
